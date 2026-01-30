@@ -15,3 +15,6 @@ web = ["dioxus/web"]
 desktop = ["dioxus/desktop"]
 mobile = ["dioxus/mobile"]
 server = ["dioxus/server"]
+
+[profile.dev.package."*"]
+opt-level = 3
